@@ -1,10 +1,10 @@
 {
   "meta": {
     "version": "13",
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-28",
     "target_period": {
-      "from": "2025-12-24",
-      "to": "2026-12-29",
+      "from": "2025-12-23",
+      "to": "2026-12-28",
       "source_rows": 246
     },
     "loaded_daily_rows": 246,
@@ -28,57 +28,114 @@
       "usdjpy": "FRED DEXJPUS / Federal Reserve H.10; Yahoo JPY=X freshness extension"
     },
     "no_imputation": true,
-    "last_automation_run_jst": "2026-12-29T13:22:30+09:00",
+    "last_automation_run_jst": "2026-12-30T00:54:52+09:00",
     "automation_status": {
-      "kioxia": "ok:347",
-      "sox": "fred-ok:5487",
-      "us10y": "fred+tnx-fresh:16235",
+      "kioxia": "ok:346",
+      "sox": "fred-ok:5488",
+      "us10y": "fred+tnx-fresh:16236",
       "usdjpy": "fred+yahoo-fresh:14087",
-      "sndk": "yahoo-ok:358",
-      "mu": "yahoo-ok:358",
-      "nvda": "yahoo-ok:358",
-      "wdc": "yahoo-ok:358"
+      "sndk": "yahoo-ok:359",
+      "mu": "yahoo-ok:359",
+      "nvda": "yahoo-ok:359",
+      "wdc": "yahoo-ok:359"
     },
     "latest_context": {
       "sox": {
-        "date": "2026-12-24",
-        "value": 9743.25,
-        "change_pct": -0.895205700998658
+        "date": "2026-12-28",
+        "value": 9825.07,
+        "change_pct": 0.8397608600826167
       },
       "us10y": {
-        "date": "2026-12-28",
-        "value": 5.0360002517700195,
-        "change_pct": -0.07936008392818161
+        "date": "2026-12-29",
+        "value": 5.061999797821045,
+        "change_pct": 0.5162832416633734
       },
       "usdjpy": {
         "date": "2026-12-29",
-        "value": 162.66200256347656,
-        "change_pct": 0.4663201057570232
+        "value": 162.64300537109375,
+        "change_pct": 0.4545867077847765
       },
       "sndk": {
-        "date": "2026-12-28",
-        "close": 87.69999694824219,
-        "change_pct": 0.27440871973680725
+        "date": "2026-12-29",
+        "close": 86.45999908447266,
+        "change_pct": -1.4139086737954387
       },
       "mu": {
-        "date": "2026-12-28",
-        "close": 746.260009765625,
-        "change_pct": -1.8130662318622703
+        "date": "2026-12-29",
+        "close": 730.2999877929688,
+        "change_pct": -2.1386677248950714
       },
       "nvda": {
-        "date": "2026-12-28",
-        "close": 141.85000610351562,
-        "change_pct": 0.014104401186409987
+        "date": "2026-12-29",
+        "close": 141.20989990234375,
+        "change_pct": -0.45125567404259437
       },
       "wdc": {
-        "date": "2026-12-28",
-        "close": 358.4700012207031,
-        "change_pct": -0.3613385865043228
+        "date": "2026-12-29",
+        "close": 354.6700134277344,
+        "change_pct": -1.0600574050906864
       }
     },
-    "latest_context_generated_jst": "2026-12-29T13:22:30+09:00"
+    "latest_context_generated_jst": "2026-12-30T00:54:52+09:00"
   },
   "sessions": [
+    {
+      "date": "2025-12-23",
+      "kioxia": {
+        "open": 3319.7223412611615,
+        "high": 3351.0029676318104,
+        "low": 3233.2020717249907,
+        "close": 3311.73583984375,
+        "change_pct": -1.7086483088689541,
+        "volume": 98103300
+      },
+      "verified": true,
+      "price_basis": "yahoo_adjclose_split_consistent",
+      "volume_basis": "reported_daily_volume",
+      "us_session_date": "2025-12-22",
+      "sox": {
+        "close": 7145.57,
+        "change_pct": 1.0994841437153458,
+        "date": "2025-12-22",
+        "source": "FRED NASDAQSOX / Nasdaq"
+      },
+      "sndk": {
+        "close": 30.131250381469727,
+        "change_pct": 1.4477515393164664,
+        "date": "2025-12-22",
+        "source": "Yahoo Finance chart / Stooq fallback"
+      },
+      "mu": {
+        "close": 276.22174072265625,
+        "change_pct": 4.012484393072224,
+        "date": "2025-12-22",
+        "source": "Yahoo Finance chart / Stooq fallback"
+      },
+      "nvda": {
+        "close": 182.96871948242188,
+        "change_pct": 1.4917831358280065,
+        "date": "2025-12-22",
+        "source": "Yahoo Finance chart / Stooq fallback"
+      },
+      "wdc": {
+        "close": 176.47901916503906,
+        "change_pct": -2.385690213737812,
+        "date": "2025-12-22",
+        "source": "Yahoo Finance chart / Stooq fallback"
+      },
+      "us10y": {
+        "value": 4.17,
+        "change_pct": 0.24038461538460343,
+        "date": "2025-12-22",
+        "source": "FRED DGS10 / Federal Reserve H.15"
+      },
+      "usdjpy": {
+        "value": 157.67599487304688,
+        "change_pct": 1.343306182797921,
+        "date": "2025-12-22",
+        "source": "FRED DEXJPUS / Federal Reserve H.10"
+      }
+    },
     {
       "date": "2025-12-24",
       "kioxia": {
@@ -112,14 +169,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 188.46705627441406,
-        "change_pct": 3.005060695741202,
+        "close": 188.46707153320312,
+        "change_pct": 3.0050776254732847,
         "date": "2025-12-23",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 177.96664428710938,
-        "change_pct": 0.8429560162576788,
+        "close": 177.9666290283203,
+        "change_pct": 0.8429386509056114,
         "date": "2025-12-23",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -170,13 +227,13 @@
       },
       "nvda": {
         "close": 187.86941528320312,
-        "change_pct": -0.317106343689455,
+        "change_pct": -0.3171144142783078,
         "date": "2025-12-24",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 179.27455139160156,
-        "change_pct": 0.7349169894905527,
+        "change_pct": 0.7349256264628679,
         "date": "2025-12-24",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -227,13 +284,13 @@
       },
       "nvda": {
         "close": 187.86941528320312,
-        "change_pct": -0.317106343689455,
+        "change_pct": -0.3171144142783078,
         "date": "2025-12-24",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 179.27455139160156,
-        "change_pct": 0.7349169894905527,
+        "change_pct": 0.7349256264628679,
         "date": "2025-12-24",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -283,8 +340,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 189.78187561035156,
-        "change_pct": 1.0179732152066912,
+        "close": 189.7818603515625,
+        "change_pct": 1.0179650931879891,
         "date": "2025-12-26",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -341,7 +398,7 @@
       },
       "nvda": {
         "close": 187.48094177246094,
-        "change_pct": -1.2124096837438536,
+        "change_pct": -1.2124017410511279,
         "date": "2025-12-29",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -392,19 +449,19 @@
       },
       "mu": {
         "close": 315.1272888183594,
-        "change_pct": 10.514696848207695,
+        "change_pct": 10.51470867601314,
         "date": "2026-01-02",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
         "close": 188.1084747314453,
-        "change_pct": 1.2600546454909933,
+        "change_pct": 1.260046328083364,
         "date": "2026-01-02",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 187.401611328125,
-        "change_pct": 8.956870685691264,
+        "close": 187.40159606933594,
+        "change_pct": 8.956852147900008,
         "date": "2026-01-02",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -448,20 +505,20 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 311.8603210449219,
-        "change_pct": -1.0367136993079007,
+        "close": 311.86029052734375,
+        "change_pct": -1.0367233835146372,
         "date": "2026-01-05",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 187.38133239746094,
-        "change_pct": -0.38655479771577683,
+        "close": 187.38134765625,
+        "change_pct": -0.386546686019007,
         "date": "2026-01-05",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 187.5813446044922,
-        "change_pct": 0.09590807415871261,
+        "change_pct": 0.09591622426190494,
         "date": "2026-01-05",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -506,19 +563,19 @@
       },
       "mu": {
         "close": 343.1112976074219,
-        "change_pct": 10.020824854470177,
+        "change_pct": 10.02083562073064,
         "date": "2026-01-06",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
         "close": 186.5048065185547,
-        "change_pct": -0.46777652164785577,
+        "change_pct": -0.46778462672993903,
         "date": "2026-01-06",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 219.03128051757812,
-        "change_pct": 16.76602541654495,
+        "close": 219.03126525878906,
+        "change_pct": 16.76601728205318,
         "date": "2026-01-06",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -568,14 +625,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 188.36744689941406,
-        "change_pct": 0.9987090497177498,
+        "close": 188.367431640625,
+        "change_pct": 0.9987008682722731,
         "date": "2026-01-07",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 199.56227111816406,
-        "change_pct": -8.888689028073138,
+        "close": 199.562255859375,
+        "change_pct": -8.888689647302684,
         "date": "2026-01-07",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -619,20 +676,20 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 326.7165222167969,
-        "change_pct": -3.6901780479737023,
+        "close": 326.71649169921875,
+        "change_pct": -3.69018704397579,
         "date": "2026-01-08",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 184.31341552734375,
-        "change_pct": -2.152193194100638,
+        "close": 184.3134307861328,
+        "change_pct": -2.1521771673494894,
         "date": "2026-01-08",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 187.38165283203125,
-        "change_pct": -6.103667901694942,
+        "close": 187.3816375732422,
+        "change_pct": -6.1036683683893145,
         "date": "2026-01-08",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -677,19 +734,19 @@
       },
       "mu": {
         "close": 345.54901123046875,
-        "change_pct": 0.2260251570823879,
+        "change_pct": 0.22603402867240607,
         "date": "2026-01-12",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 184.21383666992188,
-        "change_pct": 0.043273555830003474,
+        "close": 184.2138214111328,
+        "change_pct": 0.04327355941600164,
         "date": "2026-01-12",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 211.80274963378906,
-        "change_pct": 5.826594092217863,
+        "close": 211.80276489257812,
+        "change_pct": 5.826593647997935,
         "date": "2026-01-12",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -733,20 +790,20 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 337.81622314453125,
-        "change_pct": -2.237826714769564,
+        "close": 337.8161926269531,
+        "change_pct": -2.237835546390299,
         "date": "2026-01-13",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 185.0803985595703,
-        "change_pct": 0.47041085800800797,
+        "close": 185.08041381835938,
+        "change_pct": 0.4704274633619887,
         "date": "2026-01-13",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 213.65980529785156,
-        "change_pct": 0.8767854370509198,
+        "close": 213.6597900390625,
+        "change_pct": 0.8767709653961342,
         "date": "2026-01-13",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -790,20 +847,20 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 333.0406799316406,
-        "change_pct": -1.4136512357038167,
+        "close": 333.0406494140625,
+        "change_pct": -1.4136513634099845,
         "date": "2026-01-14",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 182.4208984375,
-        "change_pct": -1.4369431570109392,
+        "close": 182.42088317871094,
+        "change_pct": -1.4369595273644342,
         "date": "2026-01-14",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 214.65821838378906,
-        "change_pct": 0.46729102113787224,
+        "close": 214.658203125,
+        "change_pct": 0.46729105451004394,
         "date": "2026-01-14",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -847,20 +904,20 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 336.3175964355469,
-        "change_pct": 0.9839388102915514,
+        "close": 336.317626953125,
+        "change_pct": 0.9839572270916142,
         "date": "2026-01-15",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
         "close": 186.31553649902344,
-        "change_pct": 2.1349736213791326,
+        "change_pct": 2.134982164567778,
         "date": "2026-01-15",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 221.74693298339844,
-        "change_pct": 3.3023262062742864,
+        "change_pct": 3.3023335494290595,
         "date": "2026-01-15",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -904,14 +961,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 362.4133605957031,
-        "change_pct": 7.759262208320794,
+        "close": 362.413330078125,
+        "change_pct": 7.759243356173284,
         "date": "2026-01-16",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 185.4987335205078,
-        "change_pct": -0.43839767410910335,
+        "close": 185.49874877929688,
+        "change_pct": -0.4383894843524416,
         "date": "2026-01-16",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -961,14 +1018,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 362.4133605957031,
-        "change_pct": 7.759262208320794,
+        "close": 362.413330078125,
+        "change_pct": 7.759243356173284,
         "date": "2026-01-16",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 185.4987335205078,
-        "change_pct": -0.43839767410910335,
+        "close": 185.49874877929688,
+        "change_pct": -0.4383894843524416,
         "date": "2026-01-16",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -1019,19 +1076,19 @@
       },
       "mu": {
         "close": 364.6612243652344,
-        "change_pct": 0.6202485928875179,
+        "change_pct": 0.6202570657720452,
         "date": "2026-01-20",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 177.3708038330078,
-        "change_pct": -4.381663170008332,
+        "close": 177.37078857421875,
+        "change_pct": -4.381679261216275,
         "date": "2026-01-20",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 222.6155548095703,
-        "change_pct": 0.659123165827924,
+        "close": 222.61553955078125,
+        "change_pct": 0.6591162663265537,
         "date": "2026-01-20",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -1082,13 +1139,13 @@
       },
       "nvda": {
         "close": 182.60018920898438,
-        "change_pct": 2.9482785571068204,
+        "change_pct": 2.9482874135035253,
         "date": "2026-01-21",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 241.5154571533203,
-        "change_pct": 8.489928909018673,
+        "change_pct": 8.489936345269268,
         "date": "2026-01-21",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -1132,8 +1189,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 397.21099853515625,
-        "change_pct": 2.176759424934893,
+        "close": 397.2110290527344,
+        "change_pct": 2.1767672751385803,
         "date": "2026-01-22",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -1190,7 +1247,7 @@
       },
       "mu": {
         "close": 399.27911376953125,
-        "change_pct": 0.5206591061178711,
+        "change_pct": 0.5206513831523818,
         "date": "2026-01-23",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -1201,8 +1258,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 236.01422119140625,
-        "change_pct": -2.836118082730177,
+        "close": 236.0142059326172,
+        "change_pct": -2.836124364568493,
         "date": "2026-01-23",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -1252,14 +1309,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 185.73780822753906,
-        "change_pct": -0.6394251238771353,
+        "close": 185.73782348632812,
+        "change_pct": -0.6394169611768863,
         "date": "2026-01-26",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 240.46713256835938,
-        "change_pct": 1.886713162653808,
+        "change_pct": 1.886719749832988,
         "date": "2026-01-26",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -1303,14 +1360,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 409.8592834472656,
-        "change_pct": 5.435760094565278,
+        "close": 409.8592529296875,
+        "change_pct": 5.435752243958536,
         "date": "2026-01-27",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
         "close": 187.77976989746094,
-        "change_pct": 1.0993785753196539,
+        "change_pct": 1.0993702697733587,
         "date": "2026-01-27",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -1361,7 +1418,7 @@
       },
       "mu": {
         "close": 434.87603759765625,
-        "change_pct": 6.103742225863096,
+        "change_pct": 6.103750126207452,
         "date": "2026-01-28",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -1372,8 +1429,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 279.2554016113281,
-        "change_pct": 10.702145408514617,
+        "close": 279.25537109375,
+        "change_pct": 10.702133310766992,
         "date": "2026-01-28",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -1423,14 +1480,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 191.7541046142578,
-        "change_pct": 0.5169182216432588,
+        "close": 191.75408935546875,
+        "change_pct": 0.5169102230324629,
         "date": "2026-01-29",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 277.9674072265625,
-        "change_pct": -0.4612245196811915,
+        "close": 277.9673767089844,
+        "change_pct": -0.4612245700847173,
         "date": "2026-01-29",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -1480,14 +1537,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 190.37953186035156,
-        "change_pct": -0.7168413717512867,
+        "close": 190.3795166015625,
+        "change_pct": -0.7168414287937797,
         "date": "2026-01-30",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 249.83221435546875,
-        "change_pct": -10.121759652260831,
+        "close": 249.8321990966797,
+        "change_pct": -10.121755274094834,
         "date": "2026-01-30",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -1531,20 +1588,20 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 437.3937072753906,
-        "change_pct": 5.524492365763911,
+        "close": 437.3936767578125,
+        "change_pct": 5.524485003170709,
         "date": "2026-02-02",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 184.88119506835938,
-        "change_pct": -2.888092400618658,
+        "close": 184.88121032714844,
+        "change_pct": -2.888076602233025,
         "date": "2026-02-02",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 269.8004150390625,
-        "change_pct": 7.992644477458133,
+        "close": 269.8004455566406,
+        "change_pct": 7.992663288463331,
         "date": "2026-02-02",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -1589,19 +1646,19 @@
       },
       "mu": {
         "close": 419.0507507324219,
-        "change_pct": -4.193694659493518,
+        "change_pct": -4.193687974951499,
         "date": "2026-02-03",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 179.6318817138672,
-        "change_pct": -2.839290038422382,
+        "close": 179.63186645507812,
+        "change_pct": -2.8393063106746053,
         "date": "2026-02-03",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 289.7785949707031,
-        "change_pct": 7.4047995547924295,
+        "change_pct": 7.404787406056523,
         "date": "2026-02-03",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -1651,14 +1708,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 173.5060577392578,
-        "change_pct": -3.4102097668648246,
+        "close": 173.5060272216797,
+        "change_pct": -3.4102185510221705,
         "date": "2026-02-04",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 268.98175048828125,
-        "change_pct": -7.176804927404823,
+        "close": 268.9817199707031,
+        "change_pct": -7.176815458747942,
         "date": "2026-02-04",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -1708,14 +1765,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 171.20510864257812,
-        "change_pct": -1.3261491423760652,
+        "close": 171.20509338378906,
+        "change_pct": -1.3261405812438065,
         "date": "2026-02-05",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 259.7763977050781,
-        "change_pct": -3.422296407281422,
+        "change_pct": -3.4222854499657562,
         "date": "2026-02-05",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -1765,8 +1822,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 184.68197631835938,
-        "change_pct": 7.871767251943784,
+        "close": 184.6819610595703,
+        "change_pct": 7.871767953521247,
         "date": "2026-02-06",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -1822,14 +1879,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 189.29380798339844,
-        "change_pct": 2.4971747416700163,
+        "close": 189.2937774658203,
+        "change_pct": 2.4971666857936503,
         "date": "2026-02-09",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 285.5353088378906,
-        "change_pct": 1.2067244710331604,
+        "close": 285.535400390625,
+        "change_pct": 1.2067569214940121,
         "date": "2026-02-09",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -1885,8 +1942,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 273.3048095703125,
-        "change_pct": 4.258064335872103,
+        "close": 273.3048400878906,
+        "change_pct": 4.258075977466058,
         "date": "2026-02-11",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -1930,20 +1987,20 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 413.5858459472656,
-        "change_pct": 0.8846363167185345,
+        "close": 413.5858154296875,
+        "change_pct": 0.8846288726659823,
         "date": "2026-02-12",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 186.20596313476562,
-        "change_pct": -1.636422140779148,
+        "close": 186.2059783935547,
+        "change_pct": -1.636414080301063,
         "date": "2026-02-12",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 283.6483459472656,
-        "change_pct": 3.784615570144978,
+        "close": 283.64837646484375,
+        "change_pct": 3.784615147549819,
         "date": "2026-02-12",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -1988,19 +2045,19 @@
       },
       "mu": {
         "close": 411.2779846191406,
-        "change_pct": -0.5580126473717084,
+        "change_pct": -0.5580053097684723,
         "date": "2026-02-13",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
         "close": 182.09219360351562,
-        "change_pct": -2.2092576746710724,
+        "change_pct": -2.2092656882070627,
         "date": "2026-02-13",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 281.13238525390625,
-        "change_pct": -0.8869999523378636,
+        "close": 281.1323547363281,
+        "change_pct": -0.8870213747997457,
         "date": "2026-02-13",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -2045,19 +2102,19 @@
       },
       "mu": {
         "close": 411.2779846191406,
-        "change_pct": -0.5580126473717084,
+        "change_pct": -0.5580053097684723,
         "date": "2026-02-13",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
         "close": 182.09219360351562,
-        "change_pct": -2.2092576746710724,
+        "change_pct": -2.2092656882070627,
         "date": "2026-02-13",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 281.13238525390625,
-        "change_pct": -0.8869999523378636,
+        "close": 281.1323547363281,
+        "change_pct": -0.8870213747997457,
         "date": "2026-02-13",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -2107,14 +2164,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 184.2436981201172,
-        "change_pct": 1.181546816491319,
+        "close": 184.24371337890625,
+        "change_pct": 1.1815551961965598,
         "date": "2026-02-17",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 283.6583251953125,
-        "change_pct": 0.8984877139376568,
+        "change_pct": 0.8984986667057493,
         "date": "2026-02-17",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -2158,20 +2215,20 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 420.55938720703125,
-        "change_pct": 5.295429732332302,
+        "close": 420.5593566894531,
+        "change_pct": 5.295422091648017,
         "date": "2026-02-18",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
         "close": 187.2418670654297,
-        "change_pct": 1.6272843933895942,
+        "change_pct": 1.6272759767697487,
         "date": "2026-02-18",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 296.08856201171875,
-        "change_pct": 4.382115986847013,
+        "close": 296.0885314941406,
+        "change_pct": 4.382105228277489,
         "date": "2026-02-18",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -2216,19 +2273,19 @@
       },
       "mu": {
         "close": 416.9626770019531,
-        "change_pct": -0.8552205263956059,
+        "change_pct": -0.8552133320281485,
         "date": "2026-02-19",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 187.1621856689453,
-        "change_pct": -0.04255533109832621,
+        "close": 187.16220092773438,
+        "change_pct": -0.04254718185835449,
         "date": "2026-02-19",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 284.21746826171875,
-        "change_pct": -4.009305077286351,
+        "close": 284.2174987792969,
+        "change_pct": -4.009284876702046,
         "date": "2026-02-19",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -2272,20 +2329,20 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 420.57928466796875,
-        "change_pct": -1.6815847098154868,
+        "close": 420.5793151855469,
+        "change_pct": -1.6815845898501491,
         "date": "2026-02-23",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 190.79786682128906,
-        "change_pct": 0.9113889481379367,
+        "close": 190.79788208007812,
+        "change_pct": 0.9113970183832976,
         "date": "2026-02-23",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 279.9742431640625,
-        "change_pct": -1.7861920159896405,
+        "close": 279.9742126464844,
+        "change_pct": -1.7862237498644462,
         "date": "2026-02-23",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -2330,19 +2387,19 @@
       },
       "mu": {
         "close": 417.6220703125,
-        "change_pct": -0.7031288661312307,
+        "change_pct": -0.7031360711931889,
         "date": "2026-02-24",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
         "close": 192.0927734375,
-        "change_pct": 0.6786798184823528,
+        "change_pct": 0.6786717668482378,
         "date": "2026-02-24",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 270.1398620605469,
-        "change_pct": -3.5126020852399464,
+        "close": 270.139892578125,
+        "change_pct": -3.5125806678406146,
         "date": "2026-02-24",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -2386,20 +2443,20 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 428.60186767578125,
-        "change_pct": 2.6291228706052827,
+        "close": 428.6018981933594,
+        "change_pct": 2.629130178068251,
         "date": "2026-02-25",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 194.79212951660156,
-        "change_pct": 1.4052356217241213,
+        "close": 194.7921142578125,
+        "change_pct": 1.4052276782763773,
         "date": "2026-02-25",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 290.48748779296875,
-        "change_pct": 7.532255912628449,
+        "close": 290.4874572753906,
+        "change_pct": 7.532232467805944,
         "date": "2026-02-25",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -2443,20 +2500,20 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 415.1743469238281,
-        "change_pct": -3.1328656649976305,
+        "close": 415.17431640625,
+        "change_pct": -3.1328796824534044,
         "date": "2026-02-26",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 184.1640167236328,
-        "change_pct": -5.456130501444589,
+        "close": 184.16403198242188,
+        "change_pct": -5.4561152621014575,
         "date": "2026-02-26",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 281.8013000488281,
-        "change_pct": -2.990210631836676,
+        "close": 281.80133056640625,
+        "change_pct": -2.9901899346895577,
         "date": "2026-02-26",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -2500,20 +2557,20 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 411.9873046875,
-        "change_pct": -0.7676394892752958,
+        "close": 411.9872741699219,
+        "change_pct": -0.7676395457009932,
         "date": "2026-02-27",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
         "close": 176.4942626953125,
-        "change_pct": -4.164632247259236,
+        "change_pct": -4.164640187635249,
         "date": "2026-02-27",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 279.2554016113281,
-        "change_pct": -0.9034374351924113,
+        "close": 279.25537109375,
+        "change_pct": -0.9034589962861439,
         "date": "2026-02-27",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -2558,19 +2615,19 @@
       },
       "mu": {
         "close": 412.28704833984375,
-        "change_pct": 0.07275555555554813,
+        "change_pct": 0.07276296835281304,
         "date": "2026-03-02",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 181.76348876953125,
-        "change_pct": 2.9854942555924247,
+        "close": 181.7634735107422,
+        "change_pct": 2.985485610105121,
         "date": "2026-03-02",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 269.6506652832031,
-        "change_pct": -3.43940932662532,
+        "close": 269.650634765625,
+        "change_pct": -3.439409702490759,
         "date": "2026-03-02",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -2614,20 +2671,20 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 379.3276062011719,
-        "change_pct": -7.994294817503889,
+        "close": 379.32763671875,
+        "change_pct": -7.99428741548186,
         "date": "2026-03-03",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
         "close": 179.34303283691406,
-        "change_pct": -1.3316513393326401,
+        "change_pct": -1.3316430562629433,
         "date": "2026-03-03",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 250.21160888671875,
-        "change_pct": -7.208977725335231,
+        "change_pct": -7.2089672237568685,
         "date": "2026-03-03",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -2672,19 +2729,19 @@
       },
       "mu": {
         "close": 400.3980407714844,
-        "change_pct": 5.55467997210255,
+        "change_pct": 5.5546714800421615,
         "date": "2026-03-04",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 182.32127380371094,
-        "change_pct": 1.6606393455524726,
+        "close": 182.3212890625,
+        "change_pct": 1.6606478537107172,
         "date": "2026-03-04",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 260.8846130371094,
-        "change_pct": 4.265591112210432,
+        "close": 260.88458251953125,
+        "change_pct": 4.265578915502921,
         "date": "2026-03-04",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -2728,20 +2785,20 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 396.6814880371094,
-        "change_pct": -0.9282145155390831,
+        "close": 396.6815185546875,
+        "change_pct": -0.9282068937290222,
         "date": "2026-03-05",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
         "close": 182.62010192871094,
-        "change_pct": 0.16390195108100247,
+        "change_pct": 0.1638935681880227,
         "date": "2026-03-05",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 258.74200439453125,
-        "change_pct": -0.8212859384977844,
+        "change_pct": -0.8212743368380515,
         "date": "2026-03-05",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -2786,13 +2843,13 @@
       },
       "mu": {
         "close": 369.9563293457031,
-        "change_pct": -6.737183230719889,
+        "change_pct": -6.737190405632665,
         "date": "2026-03-06",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 177.1217803955078,
-        "change_pct": -3.010797538241161,
+        "close": 177.12176513671875,
+        "change_pct": -3.01080589372279,
         "date": "2026-03-06",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -2848,14 +2905,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 181.9328155517578,
-        "change_pct": 2.716230124554464,
+        "close": 181.93280029296875,
+        "change_pct": 2.7162303585538394,
         "date": "2026-03-09",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 261.76861572265625,
-        "change_pct": 6.854222223661743,
+        "close": 261.7686462402344,
+        "change_pct": 6.854234680968974,
         "date": "2026-03-09",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -2906,13 +2963,13 @@
       },
       "nvda": {
         "close": 184.04449462890625,
-        "change_pct": 1.1606916931089284,
+        "change_pct": 1.1607001775034487,
         "date": "2026-03-10",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 265.92401123046875,
-        "change_pct": 1.587430753049146,
+        "change_pct": 1.587418909757754,
         "date": "2026-03-10",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -2968,8 +3025,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 268.5111389160156,
-        "change_pct": 0.9728823183644986,
+        "close": 268.5111083984375,
+        "change_pct": 0.97287084231239,
         "date": "2026-03-11",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -3013,20 +3070,20 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 404.9737854003906,
-        "change_pct": -3.1861393624905143,
+        "close": 404.97381591796875,
+        "change_pct": -3.1861320668959303,
         "date": "2026-03-12",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 182.43077087402344,
-        "change_pct": -1.5535082368502873,
+        "close": 182.43075561523438,
+        "change_pct": -1.5535164710656302,
         "date": "2026-03-12",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 260.8896179199219,
-        "change_pct": -2.838437551180173,
+        "change_pct": -2.8384265083015725,
         "date": "2026-03-12",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -3071,19 +3128,19 @@
       },
       "mu": {
         "close": 425.7345275878906,
-        "change_pct": 5.126441003329196,
+        "change_pct": 5.126433081324722,
         "date": "2026-03-13",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 179.5519561767578,
-        "change_pct": -1.578031317564066,
+        "close": 179.55197143554688,
+        "change_pct": -1.5780147212453355,
         "date": "2026-03-13",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 271.98724365234375,
-        "change_pct": 4.253762882901757,
+        "close": 271.9872741699219,
+        "change_pct": 4.253774580407543,
         "date": "2026-03-13",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -3133,14 +3190,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 182.51046752929688,
-        "change_pct": 1.6477188082688388,
+        "close": 182.5104522705078,
+        "change_pct": 1.6477016717262538,
         "date": "2026-03-16",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 285.8917541503906,
-        "change_pct": 5.112192142297567,
+        "close": 285.89178466796875,
+        "change_pct": 5.112191568698221,
         "date": "2026-03-16",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -3191,13 +3248,13 @@
       },
       "nvda": {
         "close": 181.22544860839844,
-        "change_pct": -0.704079573239913,
+        "change_pct": -0.7040712716030129,
         "date": "2026-03-17",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 313.46112060546875,
-        "change_pct": 9.643288431668285,
+        "close": 313.4610900878906,
+        "change_pct": 9.643266053251764,
         "date": "2026-03-17",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -3254,7 +3311,7 @@
       },
       "wdc": {
         "close": 304.5610046386719,
-        "change_pct": -2.839304584123792,
+        "change_pct": -2.839295124866459,
         "date": "2026-03-18",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -3298,14 +3355,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 422.5075378417969,
-        "change_pct": -4.810135964333595,
+        "close": 422.50750732421875,
+        "change_pct": -4.810142839865628,
         "date": "2026-03-20",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 172.03118896484375,
-        "change_pct": -3.2818125744737636,
+        "close": 172.0312042236328,
+        "change_pct": -3.281795698626788,
         "date": "2026-03-20",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -3355,14 +3412,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 403.9747314453125,
-        "change_pct": -4.38638479473088,
+        "close": 403.9747619628906,
+        "change_pct": -4.386370665623862,
         "date": "2026-03-23",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
         "close": 174.95980834960938,
-        "change_pct": 1.7023769947693168,
+        "change_pct": 1.7023679739923914,
         "date": "2026-03-23",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -3413,7 +3470,7 @@
       },
       "mu": {
         "close": 395.1629333496094,
-        "change_pct": -2.181274572341907,
+        "change_pct": -2.18128196188917,
         "date": "2026-03-24",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -3424,8 +3481,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 300.7153015136719,
-        "change_pct": 2.1235495425973694,
+        "close": 300.71527099609375,
+        "change_pct": 2.1235391787636004,
         "date": "2026-03-24",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -3482,7 +3539,7 @@
       },
       "wdc": {
         "close": 295.8107604980469,
-        "change_pct": -1.6309582488611807,
+        "change_pct": -1.6309482660461838,
         "date": "2026-03-25",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -3526,8 +3583,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 355.1300964355469,
-        "change_pct": -6.969562396746909,
+        "close": 355.130126953125,
+        "change_pct": -6.969554402314227,
         "date": "2026-03-26",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -3584,7 +3641,7 @@
       },
       "mu": {
         "close": 356.88848876953125,
-        "change_pct": 0.49514033072202146,
+        "change_pct": 0.4951316948219153,
         "date": "2026-03-27",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -3595,8 +3652,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 275.0338439941406,
-        "change_pct": 0.7279952306728399,
+        "close": 275.03387451171875,
+        "change_pct": 0.7280064073862835,
         "date": "2026-03-27",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -3646,14 +3703,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 164.53036499023438,
-        "change_pct": -1.4028159097299486,
+        "close": 164.5303497314453,
+        "change_pct": -1.4028250537784337,
         "date": "2026-03-30",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 251.3901824951172,
-        "change_pct": -8.596637110423089,
+        "change_pct": -8.596647252480217,
         "date": "2026-03-30",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -3697,14 +3754,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 337.6682434082031,
-        "change_pct": 4.98445734294477,
+        "close": 337.66827392578125,
+        "change_pct": 4.984466831167134,
         "date": "2026-03-31",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 173.72462463378906,
-        "change_pct": 5.588184068090052,
+        "close": 173.72459411621094,
+        "change_pct": 5.588175312197974,
         "date": "2026-03-31",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -3755,13 +3812,13 @@
       },
       "mu": {
         "close": 367.66302490234375,
-        "change_pct": 8.882914541027853,
+        "change_pct": 8.882904700473947,
         "date": "2026-04-01",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 175.0693817138672,
-        "change_pct": 0.7740739592402957,
+        "close": 175.06936645507812,
+        "change_pct": 0.7740828785402831,
         "date": "2026-04-01",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -3818,7 +3875,7 @@
       },
       "nvda": {
         "close": 176.70303344726562,
-        "change_pct": 0.9331453149634461,
+        "change_pct": 0.9331541121482712,
         "date": "2026-04-02",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -3875,7 +3932,7 @@
       },
       "nvda": {
         "close": 176.70303344726562,
-        "change_pct": 0.9331453149634461,
+        "change_pct": 0.9331541121482712,
         "date": "2026-04-02",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -3931,8 +3988,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 176.9520721435547,
-        "change_pct": 0.1409362880934184,
+        "close": 176.95205688476562,
+        "change_pct": 0.14092765282058828,
         "date": "2026-04-06",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -3982,14 +4039,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 377.3880310058594,
-        "change_pct": -0.04766351000651259,
+        "close": 377.3880615234375,
+        "change_pct": -0.04765542733565775,
         "date": "2026-04-07",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 177.41029357910156,
-        "change_pct": 0.2589522857777693,
+        "close": 177.4102783203125,
+        "change_pct": 0.25895230810755177,
         "date": "2026-04-07",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -4039,20 +4096,20 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 406.52325439453125,
-        "change_pct": 7.720229841687676,
+        "close": 406.5232849121094,
+        "change_pct": 7.720229217389396,
         "date": "2026-04-08",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 181.37486267089844,
-        "change_pct": 2.2346894375828263,
+        "close": 181.3748779296875,
+        "change_pct": 2.2347068314818586,
         "date": "2026-04-08",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 338.4033203125,
-        "change_pct": 8.5972496165877,
+        "close": 338.4033508300781,
+        "change_pct": 8.597259410005353,
         "date": "2026-04-08",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -4096,20 +4153,20 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 421.2957458496094,
-        "change_pct": 3.633861358578372,
+        "close": 421.29571533203125,
+        "change_pct": 3.633846071846958,
         "date": "2026-04-09",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 183.19778442382812,
-        "change_pct": 1.005057551022026,
+        "close": 183.1977996826172,
+        "change_pct": 1.0050574664680845,
         "date": "2026-04-09",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 337.50433349609375,
-        "change_pct": -0.2656554361157193,
+        "close": 337.5043640136719,
+        "change_pct": -0.2656554121586274,
         "date": "2026-04-09",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -4154,19 +4211,19 @@
       },
       "mu": {
         "close": 420.3761901855469,
-        "change_pct": -0.21826844280330437,
+        "change_pct": -0.2182612148712848,
         "date": "2026-04-10",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
         "close": 187.89950561523438,
-        "change_pct": 2.566472736661929,
+        "change_pct": 2.566464193763629,
         "date": "2026-04-10",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 343.04815673828125,
-        "change_pct": 1.6425932031037593,
+        "change_pct": 1.6425840124499214,
         "date": "2026-04-10",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -4267,8 +4324,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 465.42327880859375,
-        "change_pct": 9.166358157511745,
+        "close": 465.4233093261719,
+        "change_pct": 9.166365315496773,
         "date": "2026-04-14",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -4324,8 +4381,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 455.99810791015625,
-        "change_pct": -2.0250750934857398,
+        "close": 455.9980773925781,
+        "change_pct": -2.025088074604464,
         "date": "2026-04-15",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -4336,8 +4393,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 364.5942077636719,
-        "change_pct": -0.3331288054389092,
+        "close": 364.59417724609375,
+        "change_pct": -0.3331371478411338,
         "date": "2026-04-15",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -4381,8 +4438,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 456.9975891113281,
-        "change_pct": 0.21918538341145766,
+        "close": 456.99755859375,
+        "change_pct": 0.2191853980803904,
         "date": "2026-04-16",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -4394,7 +4451,7 @@
       },
       "wdc": {
         "close": 361.2878723144531,
-        "change_pct": -0.9068535316287596,
+        "change_pct": -0.9068452372482438,
         "date": "2026-04-16",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -4438,14 +4495,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 454.83868408203125,
-        "change_pct": -0.4724105948775481,
+        "close": 454.8386535644531,
+        "change_pct": -0.4724106264243799,
         "date": "2026-04-17",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 200.8989715576172,
-        "change_pct": 1.6788525511199026,
+        "close": 200.89895629882812,
+        "change_pct": 1.6788448283518331,
         "date": "2026-04-17",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -4495,14 +4552,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 448.1920471191406,
-        "change_pct": -1.4613174286846498,
+        "close": 448.19207763671875,
+        "change_pct": -1.4613041076537492,
         "date": "2026-04-20",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 201.27749633789062,
-        "change_pct": 0.1884154893072143,
+        "close": 201.27748107910156,
+        "change_pct": 0.18841550361785586,
         "date": "2026-04-20",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -4552,14 +4609,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 449.15155029296875,
-        "change_pct": 0.21408304319443516,
+        "close": 449.1515808105469,
+        "change_pct": 0.2140830286174511,
         "date": "2026-04-21",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 199.10594177246094,
-        "change_pct": -1.078885918664363,
+        "close": 199.10595703125,
+        "change_pct": -1.0788708385108259,
         "date": "2026-04-21",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -4610,19 +4667,19 @@
       },
       "mu": {
         "close": 487.2322082519531,
-        "change_pct": 8.478353895059577,
+        "change_pct": 8.478346524504099,
         "date": "2026-04-22",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 201.71580505371094,
-        "change_pct": 1.3107912591742599,
+        "close": 201.71578979492188,
+        "change_pct": 1.3107758314143458,
         "date": "2026-04-22",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 388.66741943359375,
-        "change_pct": 1.3782941457741948,
+        "close": 388.6673889160156,
+        "change_pct": 1.3782861857038142,
         "date": "2026-04-22",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -4673,13 +4730,13 @@
       },
       "nvda": {
         "close": 198.8668670654297,
-        "change_pct": -1.4123523873216914,
+        "change_pct": -1.4123449296599921,
         "date": "2026-04-23",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 402.6717834472656,
-        "change_pct": 3.6031741569901854,
+        "close": 402.67181396484375,
+        "change_pct": 3.6031901436048397,
         "date": "2026-04-23",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -4729,14 +4786,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 207.46347045898438,
-        "change_pct": 4.322793193461583,
+        "close": 207.46343994140625,
+        "change_pct": 4.322777847728743,
         "date": "2026-04-24",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 403.5508117675781,
-        "change_pct": 0.2182989612004027,
+        "change_pct": 0.2182913658841601,
         "date": "2026-04-24",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -4787,7 +4844,7 @@
       },
       "nvda": {
         "close": 215.77114868164062,
-        "change_pct": 4.004405307727987,
+        "change_pct": 4.004420606628667,
         "date": "2026-04-27",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -4850,7 +4907,7 @@
       },
       "wdc": {
         "close": 412.3011169433594,
-        "change_pct": 5.567923213798465,
+        "change_pct": 5.567939711732883,
         "date": "2026-04-29",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -4906,8 +4963,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 434.036865234375,
-        "change_pct": 5.271814069327796,
+        "close": 434.0368957519531,
+        "change_pct": 5.271821471097238,
         "date": "2026-04-30",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -4952,19 +5009,19 @@
       },
       "mu": {
         "close": 666.2511596679688,
-        "change_pct": 4.12213963268333,
+        "change_pct": 4.122149564490796,
         "date": "2026-05-06",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 207.02516174316406,
-        "change_pct": 5.765916492359802,
+        "close": 207.025146484375,
+        "change_pct": 5.765908696883182,
         "date": "2026-05-06",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 482.61279296875,
-        "change_pct": 3.8451569928311002,
+        "change_pct": 3.845150173783818,
         "date": "2026-05-06",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -5015,7 +5072,7 @@
       },
       "nvda": {
         "close": 210.68093872070312,
-        "change_pct": 1.7658611865133622,
+        "change_pct": 1.765868687166483,
         "date": "2026-05-07",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -5134,8 +5191,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 515.2564697265625,
-        "change_pct": 7.464583119048185,
+        "close": 515.2565307617188,
+        "change_pct": 7.464595848859457,
         "date": "2026-05-11",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -5191,8 +5248,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 488.1966247558594,
-        "change_pct": -5.251723473761194,
+        "close": 488.19659423828125,
+        "change_pct": -5.251740620042988,
         "date": "2026-05-12",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -5242,14 +5299,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 224.95542907714844,
-        "change_pct": 2.2873370265257043,
+        "close": 224.9554443359375,
+        "change_pct": 2.2873439647040916,
         "date": "2026-05-13",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 493.5406494140625,
-        "change_pct": 1.0946459658289553,
+        "change_pct": 1.094652285339981,
         "date": "2026-05-13",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -5293,14 +5350,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 775.6156005859375,
-        "change_pct": -3.4368970593498527,
+        "close": 775.6155395507812,
+        "change_pct": -3.4369046581450236,
         "date": "2026-05-14",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
         "close": 234.8270721435547,
-        "change_pct": 4.388266203177871,
+        "change_pct": 4.388259122493343,
         "date": "2026-05-14",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -5351,7 +5408,7 @@
       },
       "mu": {
         "close": 724.2916259765625,
-        "change_pct": -6.617192146548156,
+        "change_pct": -6.617184798017894,
         "date": "2026-05-15",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -5362,8 +5419,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 481.4840393066406,
-        "change_pct": -1.457636375196858,
+        "close": 481.48406982421875,
+        "change_pct": -1.4576301293526828,
         "date": "2026-05-15",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -5407,8 +5464,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 681.1934814453125,
-        "change_pct": -5.950385588559137,
+        "close": 681.1935424804688,
+        "change_pct": -5.950377161683262,
         "date": "2026-05-18",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -5419,8 +5476,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 458.1700134277344,
-        "change_pct": -4.842118113090422,
+        "close": 458.1700439453125,
+        "change_pct": -4.842117806185731,
         "date": "2026-05-18",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -5465,7 +5522,7 @@
       },
       "mu": {
         "close": 698.384765625,
-        "change_pct": 2.5237006295497855,
+        "change_pct": 2.523691443393883,
         "date": "2026-05-19",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -5477,7 +5534,7 @@
       },
       "wdc": {
         "close": 455.293212890625,
-        "change_pct": -0.6278893102555916,
+        "change_pct": -0.6278959291871278,
         "date": "2026-05-19",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -5521,8 +5578,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 731.6178588867188,
-        "change_pct": 4.7585650342727215,
+        "close": 731.617919921875,
+        "change_pct": 4.75857377374691,
         "date": "2026-05-20",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -5578,8 +5635,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 761.712646484375,
-        "change_pct": 4.113457214323701,
+        "close": 761.7125854492188,
+        "change_pct": 4.113440186177697,
         "date": "2026-05-21",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -5590,8 +5647,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 485.91912841796875,
-        "change_pct": 5.839604846636393,
+        "close": 485.9191589355469,
+        "change_pct": 5.8396114937680155,
         "date": "2026-05-21",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -5636,19 +5693,19 @@
       },
       "mu": {
         "close": 750.6182250976562,
-        "change_pct": -1.4565100681896537,
+        "change_pct": -1.4565021720127747,
         "date": "2026-05-22",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 214.49609375,
-        "change_pct": -1.9042440469345112,
+        "close": 214.49610900878906,
+        "change_pct": -1.9042370686141896,
         "date": "2026-05-22",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 483.7415771484375,
-        "change_pct": -0.4481303867622577,
+        "close": 483.7415466308594,
+        "change_pct": -0.44814291938144457,
         "date": "2026-05-22",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -5693,19 +5750,19 @@
       },
       "mu": {
         "close": 750.6182250976562,
-        "change_pct": -1.4565100681896537,
+        "change_pct": -1.4565021720127747,
         "date": "2026-05-22",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 214.49609375,
-        "change_pct": -1.9042440469345112,
+        "close": 214.49610900878906,
+        "change_pct": -1.9042370686141896,
         "date": "2026-05-22",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 483.7415771484375,
-        "change_pct": -0.4481303867622577,
+        "close": 483.7415466308594,
+        "change_pct": -0.44814291938144457,
         "date": "2026-05-22",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -5749,20 +5806,20 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 895.4246215820312,
-        "change_pct": 19.291617448475296,
+        "close": 895.424560546875,
+        "change_pct": 19.2916093171571,
         "date": "2026-05-26",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 214.02792358398438,
-        "change_pct": -0.21826512447414848,
+        "close": 214.02793884277344,
+        "change_pct": -0.2182651089472354,
         "date": "2026-05-26",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 524.0667114257812,
-        "change_pct": 8.336090214749081,
+        "close": 524.066650390625,
+        "change_pct": 8.33608443199061,
         "date": "2026-05-26",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -5806,20 +5863,20 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 927.9380493164062,
-        "change_pct": 3.631062509419336,
+        "close": 927.93798828125,
+        "change_pct": 3.6310627569247744,
         "date": "2026-05-27",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 211.7766876220703,
-        "change_pct": -1.0518421728418437,
+        "close": 211.77667236328125,
+        "change_pct": -1.0518563565413697,
         "date": "2026-05-27",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 530.010009765625,
-        "change_pct": 1.134072859478974,
+        "change_pct": 1.1340846380073932,
         "date": "2026-05-27",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -5864,13 +5921,13 @@
       },
       "mu": {
         "close": 923.0505981445312,
-        "change_pct": -0.5267001579982056,
+        "change_pct": -0.5266936151381518,
         "date": "2026-05-28",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
         "close": 213.4202880859375,
-        "change_pct": 0.7761007513727325,
+        "change_pct": 0.7761080124239594,
         "date": "2026-05-28",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -5920,14 +5977,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 970.50634765625,
-        "change_pct": 5.141186150262178,
+        "close": 970.5064086914062,
+        "change_pct": 5.141192762592661,
         "date": "2026-05-29",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 210.32232666015625,
-        "change_pct": -1.4515777546574182,
+        "close": 210.3223419189453,
+        "change_pct": -1.4515706050142407,
         "date": "2026-05-29",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -5977,20 +6034,20 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 1034.9735107421875,
-        "change_pct": 6.642631780989805,
+        "close": 1034.9736328125,
+        "change_pct": 6.642637652235495,
         "date": "2026-06-01",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
         "close": 223.4911346435547,
-        "change_pct": 6.261250620661363,
+        "change_pct": 6.261242911456555,
         "date": "2026-06-01",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 545.5926513671875,
-        "change_pct": 2.8218468890231385,
+        "close": 545.5927124023438,
+        "change_pct": 2.8218583916478135,
         "date": "2026-06-01",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -6035,7 +6092,7 @@
       },
       "mu": {
         "close": 1063.55908203125,
-        "change_pct": 2.76196163402902,
+        "change_pct": 2.7619495137349626,
         "date": "2026-06-02",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -6047,7 +6104,7 @@
       },
       "wdc": {
         "close": 562.473876953125,
-        "change_pct": 3.0941079473184363,
+        "change_pct": 3.094096414237346,
         "date": "2026-06-02",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -6097,14 +6154,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 213.91836547851562,
-        "change_pct": -3.6217481153127506,
+        "close": 213.91835021972656,
+        "change_pct": -3.621754989969872,
         "date": "2026-06-03",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 593.449462890625,
-        "change_pct": 5.507026585001995,
+        "close": 593.4494018554688,
+        "change_pct": 5.507015733803611,
         "date": "2026-06-03",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -6155,13 +6212,13 @@
       },
       "nvda": {
         "close": 218.06707763671875,
-        "change_pct": 1.9393903599267182,
+        "change_pct": 1.9393976312601646,
         "date": "2026-06-04",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 574.8601684570312,
-        "change_pct": -3.13241406320387,
+        "close": 574.860107421875,
+        "change_pct": -3.1324143853667663,
         "date": "2026-06-04",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -6218,7 +6275,7 @@
       },
       "wdc": {
         "close": 511.2843322753906,
-        "change_pct": -11.059356634898364,
+        "change_pct": -11.059347191720814,
         "date": "2026-06-05",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -6268,8 +6325,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 208.07424926757812,
-        "change_pct": 1.7259922334862843,
+        "close": 208.07423400878906,
+        "change_pct": 1.7259847735749068,
         "date": "2026-06-08",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -6319,14 +6376,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 935.414306640625,
-        "change_pct": -1.4105411236391086,
+        "close": 935.4142456054688,
+        "change_pct": -1.410547556535191,
         "date": "2026-06-09",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
         "close": 207.62545776367188,
-        "change_pct": -0.21568815241962414,
+        "change_pct": -0.2156808348977135,
         "date": "2026-06-09",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -6376,8 +6433,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 891.4266357421875,
-        "change_pct": -4.702480022612809,
+        "close": 891.4265747070312,
+        "change_pct": -4.702480329446502,
         "date": "2026-06-10",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -6433,8 +6490,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 995.36376953125,
-        "change_pct": 11.659639685606438,
+        "close": 995.3637084960938,
+        "change_pct": 11.659640483931222,
         "date": "2026-06-11",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -6490,8 +6547,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 981.1110229492188,
-        "change_pct": -1.4319133384514626,
+        "close": 981.1109619140625,
+        "change_pct": -1.4319134262556044,
         "date": "2026-06-12",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -6502,8 +6559,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 562.4507446289062,
-        "change_pct": 6.3556898352173485,
+        "close": 562.45068359375,
+        "change_pct": 6.355678293875799,
         "date": "2026-06-12",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -6548,7 +6605,7 @@
       },
       "mu": {
         "close": 1087.43701171875,
-        "change_pct": 10.837304472425103,
+        "change_pct": 10.8373113676413,
         "date": "2026-06-15",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -6560,7 +6617,7 @@
       },
       "wdc": {
         "close": 652.9736328125,
-        "change_pct": 16.094367204246286,
+        "change_pct": 16.094379802395874,
         "date": "2026-06-15",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -6610,8 +6667,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 206.84756469726562,
-        "change_pct": -2.3723245937738224,
+        "close": 206.8475799560547,
+        "change_pct": -2.372317391948131,
         "date": "2026-06-16",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -6668,13 +6725,13 @@
       },
       "nvda": {
         "close": 204.0950469970703,
-        "change_pct": -1.3306986254461362,
+        "change_pct": -1.330705904110241,
         "date": "2026-06-17",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 711.5237426757812,
-        "change_pct": 4.558944164636491,
+        "close": 711.523681640625,
+        "change_pct": 4.558935195474811,
         "date": "2026-06-17",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -6730,8 +6787,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 745.5946655273438,
-        "change_pct": 4.788444967898631,
+        "close": 745.5946044921875,
+        "change_pct": 4.788445378655859,
         "date": "2026-06-18",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -6787,8 +6844,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 745.5946655273438,
-        "change_pct": 4.788444967898631,
+        "close": 745.5946044921875,
+        "change_pct": 4.788445378655859,
         "date": "2026-06-18",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -6838,14 +6895,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 208.08421325683594,
-        "change_pct": -0.9682478382157411,
+        "close": 208.08419799804688,
+        "change_pct": -0.9682551002016093,
         "date": "2026-06-22",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 731.9962158203125,
-        "change_pct": -1.823839458053711,
+        "change_pct": -1.8238314212502438,
         "date": "2026-06-22",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -6889,14 +6946,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 1051.2352294921875,
-        "change_pct": -13.175888080753495,
+        "close": 1051.2353515625,
+        "change_pct": -13.17587799866513,
         "date": "2026-06-23",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 199.49754333496094,
-        "change_pct": -4.1265359766992855,
+        "close": 199.49755859375,
+        "change_pct": -4.126521613321865,
         "date": "2026-06-23",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -6946,14 +7003,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 1047.97705078125,
-        "change_pct": -0.3099381203683027,
+        "close": 1047.9769287109375,
+        "change_pct": -0.30996130854231696,
         "date": "2026-06-24",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 198.46038818359375,
-        "change_pct": -0.5198836707606902,
+        "close": 198.4603729248047,
+        "change_pct": -0.5198989282156563,
         "date": "2026-06-24",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -7004,13 +7061,13 @@
       },
       "mu": {
         "close": 1212.9432373046875,
-        "change_pct": 15.741393039137442,
+        "change_pct": 15.741406520911339,
         "date": "2026-06-25",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
         "close": 195.209228515625,
-        "change_pct": -1.6381907229573334,
+        "change_pct": -1.638183160328699,
         "date": "2026-06-25",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -7066,14 +7123,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 192.0079345703125,
-        "change_pct": -1.6399296127827534,
+        "close": 192.00791931152344,
+        "change_pct": -1.6399374294158053,
         "date": "2026-06-26",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 585.95068359375,
-        "change_pct": -13.168693423553856,
+        "close": 585.9507446289062,
+        "change_pct": -13.168684378829598,
         "date": "2026-06-26",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -7124,13 +7181,13 @@
       },
       "nvda": {
         "close": 194.44129943847656,
-        "change_pct": 1.2673251621656112,
+        "change_pct": 1.2673332098376067,
         "date": "2026-06-29",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 651.324951171875,
-        "change_pct": 11.156957301794046,
+        "close": 651.3250122070312,
+        "change_pct": 11.156956139637252,
         "date": "2026-06-29",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -7174,20 +7231,20 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 1153.703125,
-        "change_pct": 0.7866922104450502,
+        "close": 1153.7032470703125,
+        "change_pct": 0.7867028744215521,
         "date": "2026-06-30",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 199.54742431640625,
-        "change_pct": 2.626049554634524,
+        "close": 199.5474090576172,
+        "change_pct": 2.6260417071303666,
         "date": "2026-06-30",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 638.1762084960938,
-        "change_pct": -2.0187684583745535,
+        "change_pct": -2.0187776401189406,
         "date": "2026-06-30",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -7232,19 +7289,19 @@
       },
       "mu": {
         "close": 1031.75537109375,
-        "change_pct": -10.570115592453643,
+        "change_pct": -10.570125054795,
         "date": "2026-07-01",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 197.04421997070312,
-        "change_pct": -1.2544408199095525,
+        "close": 197.0442352294922,
+        "change_pct": -1.25442562243554,
         "date": "2026-07-01",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 597.860595703125,
-        "change_pct": -6.317316793738714,
+        "close": 597.8605346679688,
+        "change_pct": -6.317326357736164,
         "date": "2026-07-01",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -7288,20 +7345,20 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 975.0640869140625,
-        "change_pct": -5.494643959991197,
+        "close": 975.0641479492188,
+        "change_pct": -5.494638044329603,
         "date": "2026-07-02",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 194.3016815185547,
-        "change_pct": -1.391839076810375,
+        "close": 194.30169677734375,
+        "change_pct": -1.3918389690285915,
         "date": "2026-07-02",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 538.5411376953125,
-        "change_pct": -9.921954789150933,
+        "close": 538.5410766601562,
+        "change_pct": -9.921955802076232,
         "date": "2026-07-02",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -7345,20 +7402,20 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "mu": {
-        "close": 975.0640869140625,
-        "change_pct": -5.494643959991197,
+        "close": 975.0641479492188,
+        "change_pct": -5.494638044329603,
         "date": "2026-07-02",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 194.3016815185547,
-        "change_pct": -1.391839076810375,
+        "close": 194.30169677734375,
+        "change_pct": -1.3918389690285915,
         "date": "2026-07-02",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 538.5411376953125,
-        "change_pct": -9.921954789150933,
+        "close": 538.5410766601562,
+        "change_pct": -9.921955802076232,
         "date": "2026-07-02",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -7403,19 +7460,19 @@
       },
       "mu": {
         "close": 984.4008178710938,
-        "change_pct": 0.9575504915354527,
+        "change_pct": 0.9575441719923861,
         "date": "2026-07-06",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
         "close": 195.01974487304688,
-        "change_pct": 0.36956106034709,
+        "change_pct": 0.3695531781824579,
         "date": "2026-07-06",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 576.9683227539062,
-        "change_pct": 7.135422416018744,
+        "close": 576.9683837890625,
+        "change_pct": 7.135445891559278,
         "date": "2026-07-06",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -7471,8 +7528,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 531.64697265625,
-        "change_pct": -7.855084639887089,
+        "close": 531.6469116210938,
+        "change_pct": -7.855104966122051,
         "date": "2026-07-07",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -7522,14 +7579,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 203.56649780273438,
-        "change_pct": 3.6510507685995286,
+        "close": 203.5664825439453,
+        "change_pct": 3.651042999199672,
         "date": "2026-07-08",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 549.8314819335938,
-        "change_pct": 3.4204105755533787,
+        "change_pct": 3.4204224486232393,
         "date": "2026-07-08",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -7579,14 +7636,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 202.23013305664062,
-        "change_pct": -0.6564757759839002,
+        "close": 202.23011779785156,
+        "change_pct": -0.6564758251915381,
         "date": "2026-07-09",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 577.5578002929688,
-        "change_pct": 5.042693856282976,
+        "close": 577.557861328125,
+        "change_pct": 5.042704956985333,
         "date": "2026-07-09",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -7637,13 +7694,13 @@
       },
       "nvda": {
         "close": 210.38795471191406,
-        "change_pct": 4.0339298263669665,
+        "change_pct": 4.033937675997912,
         "date": "2026-07-10",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 582.093994140625,
-        "change_pct": 0.7854095027987285,
+        "change_pct": 0.7853988519988198,
         "date": "2026-07-10",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -7699,8 +7756,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 555.0770263671875,
-        "change_pct": -4.641341097037777,
+        "close": 555.0769653320312,
+        "change_pct": -4.64135158248461,
         "date": "2026-07-13",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -7750,14 +7807,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 211.2256622314453,
-        "change_pct": 4.063282849103911,
+        "close": 211.22567749023438,
+        "change_pct": 4.0632903665601905,
         "date": "2026-07-14",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 562.8403930664062,
-        "change_pct": 1.3986107027393446,
+        "change_pct": 1.3986218523283744,
         "date": "2026-07-14",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -7808,13 +7865,13 @@
       },
       "nvda": {
         "close": 211.92376708984375,
-        "change_pct": 0.3305019148826194,
+        "change_pct": 0.3304946670802611,
         "date": "2026-07-15",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 513.402587890625,
-        "change_pct": -8.783627789476789,
+        "close": 513.4025268554688,
+        "change_pct": -8.78363863360898,
         "date": "2026-07-15",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -7864,14 +7921,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 206.83758544921875,
-        "change_pct": -2.4000052992964926,
+        "close": 206.8376007080078,
+        "change_pct": -2.39999809916539,
         "date": "2026-07-16",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 466.4125671386719,
-        "change_pct": -9.152665346900013,
+        "close": 466.41253662109375,
+        "change_pct": -9.152660490820574,
         "date": "2026-07-16",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -7922,7 +7979,7 @@
       },
       "nvda": {
         "close": 202.72877502441406,
-        "change_pct": 0.2317410035144407,
+        "change_pct": 0.23174856514149855,
         "date": "2026-07-20",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -7984,8 +8041,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 547.923095703125,
-        "change_pct": 12.50871966602707,
+        "close": 547.9231567382812,
+        "change_pct": 12.508732198784568,
         "date": "2026-07-21",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -8035,14 +8092,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 211.48495483398438,
-        "change_pct": 2.30112386819159,
+        "close": 211.48497009277344,
+        "change_pct": 2.3011312492900338,
         "date": "2026-07-22",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 556.196044921875,
-        "change_pct": 1.509874156360147,
+        "change_pct": 1.509862848805521,
         "date": "2026-07-22",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -8093,13 +8150,13 @@
       },
       "nvda": {
         "close": 208.19390869140625,
-        "change_pct": -1.5561608839558372,
+        "change_pct": -1.556167986747936,
         "date": "2026-07-23",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 557.8246459960938,
-        "change_pct": 0.29281061760291216,
+        "close": 557.82470703125,
+        "change_pct": 0.29282159127970164,
         "date": "2026-07-23",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -8156,7 +8213,7 @@
       },
       "wdc": {
         "close": 519.357421875,
-        "change_pct": -6.895934842105045,
+        "change_pct": -6.895945029214168,
         "date": "2026-07-24",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -8269,8 +8326,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 463.1153564453125,
-        "change_pct": -6.910755227349464,
+        "close": 463.1153869628906,
+        "change_pct": -6.9107490931147435,
         "date": "2026-07-28",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -8326,8 +8383,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 461.6466369628906,
-        "change_pct": -0.3171390155781384,
+        "close": 461.6466064453125,
+        "change_pct": -0.31715217393453177,
         "date": "2026-07-29",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -8383,8 +8440,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 532.586181640625,
-        "change_pct": 15.366633047396562,
+        "close": 532.5861206054688,
+        "change_pct": 15.366627452629157,
         "date": "2026-07-30",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -8434,14 +8491,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 200.2056427001953,
-        "change_pct": 2.9276139283999747,
+        "close": 200.20562744140625,
+        "change_pct": 2.927606083712231,
         "date": "2026-07-31",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 544.3761596679688,
-        "change_pct": 2.213722104284588,
+        "close": 544.3760986328125,
+        "change_pct": 2.2137223579804077,
         "date": "2026-07-31",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -8492,13 +8549,13 @@
       },
       "nvda": {
         "close": 206.0796661376953,
-        "change_pct": 2.933994945535212,
+        "change_pct": 2.9340027907098776,
         "date": "2026-08-03",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 526.7710571289062,
-        "change_pct": -3.2339958733314855,
+        "close": 526.7711181640625,
+        "change_pct": -3.23397381203262,
         "date": "2026-08-03",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -8548,14 +8605,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 211.36529541015625,
-        "change_pct": 2.5648475521739655,
+        "close": 211.3652801513672,
+        "change_pct": 2.5648401478582716,
         "date": "2026-08-04",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 548.0929565429688,
-        "change_pct": 4.047659628506284,
+        "change_pct": 4.047647572862112,
         "date": "2026-08-04",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -8606,7 +8663,7 @@
       },
       "nvda": {
         "close": 218.62554931640625,
-        "change_pct": 3.4349318757184832,
+        "change_pct": 3.434939342847465,
         "date": "2026-08-05",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -8668,8 +8725,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 451.1355895996094,
-        "change_pct": -13.03040921236418,
+        "close": 451.13555908203125,
+        "change_pct": -13.030415095520699,
         "date": "2026-08-06",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -8725,8 +8782,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 433.9302062988281,
-        "change_pct": -3.81379427769184,
+        "close": 433.93023681640625,
+        "change_pct": -3.8137810064527655,
         "date": "2026-08-07",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -8777,7 +8834,7 @@
       },
       "nvda": {
         "close": 216.91021728515625,
-        "change_pct": -0.022983823551747662,
+        "change_pct": -0.02297679217396764,
         "date": "2026-08-11",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -8833,8 +8890,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 223.4823455810547,
-        "change_pct": 3.029884151219364,
+        "close": 223.48233032226562,
+        "change_pct": 3.0298771166088034,
         "date": "2026-08-12",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -8891,13 +8948,13 @@
       },
       "nvda": {
         "close": 224.68907165527344,
-        "change_pct": 0.5399648330525864,
+        "change_pct": 0.5399716976584479,
         "date": "2026-08-13",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 486.8751525878906,
-        "change_pct": 7.308969764476081,
+        "close": 486.8751220703125,
+        "change_pct": 7.308963038296179,
         "date": "2026-08-13",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -8947,14 +9004,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 224.5494384765625,
-        "change_pct": -0.062145069042418566,
+        "close": 224.54945373535156,
+        "change_pct": -0.0621382779737889,
         "date": "2026-08-14",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 508.3667907714844,
-        "change_pct": 4.414199013722331,
+        "change_pct": 4.414205558456974,
         "date": "2026-08-14",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -9005,7 +9062,7 @@
       },
       "nvda": {
         "close": 224.39984130859375,
-        "change_pct": -0.06662103854887524,
+        "change_pct": -0.06662782931289302,
         "date": "2026-08-17",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -9067,8 +9124,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 495.737548828125,
-        "change_pct": -7.434568148584009,
+        "close": 495.7375793457031,
+        "change_pct": -7.434562450260762,
         "date": "2026-08-18",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -9125,7 +9182,7 @@
       },
       "wdc": {
         "close": 461.6965637207031,
-        "change_pct": -6.86673526907361,
+        "change_pct": -6.866741002352272,
         "date": "2026-08-19",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -9175,8 +9232,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 216.26197814941406,
-        "change_pct": -0.32634405414763146,
+        "close": 216.26199340820312,
+        "change_pct": -0.3263370214768635,
         "date": "2026-08-20",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -9233,13 +9290,13 @@
       },
       "nvda": {
         "close": 214.13775634765625,
-        "change_pct": -0.9822446922640338,
+        "change_pct": -0.9822516786559432,
         "date": "2026-08-21",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 459.048828125,
-        "change_pct": -2.0488197237643613,
+        "close": 459.0488586425781,
+        "change_pct": -2.0488132119673264,
         "date": "2026-08-21",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -9295,8 +9352,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 435.0093078613281,
-        "change_pct": -5.236811160560428,
+        "close": 435.00933837890625,
+        "change_pct": -5.236810812417114,
         "date": "2026-08-24",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -9353,7 +9410,7 @@
       },
       "wdc": {
         "close": 450.3662414550781,
-        "change_pct": 3.530254023586421,
+        "change_pct": 3.5302467605409227,
         "date": "2026-08-25",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -9409,8 +9466,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 468.4808044433594,
-        "change_pct": 4.022184906611859,
+        "close": 468.48077392578125,
+        "change_pct": 4.022178130442744,
         "date": "2026-08-26",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -9466,8 +9523,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 461.60662841796875,
-        "change_pct": -1.467333551383898,
+        "close": 461.6066589355469,
+        "change_pct": -1.4673206186522014,
         "date": "2026-08-27",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -9517,14 +9574,14 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 216.9600830078125,
-        "change_pct": -4.574956534671393,
+        "close": 216.96006774902344,
+        "change_pct": -4.574963245908725,
         "date": "2026-08-28",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
         "close": 459.058837890625,
-        "change_pct": -0.5519397622333999,
+        "change_pct": -0.551946336908804,
         "date": "2026-08-28",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -9575,13 +9632,13 @@
       },
       "nvda": {
         "close": 220.1813201904297,
-        "change_pct": 1.484714210079452,
+        "change_pct": 1.484721347493556,
         "date": "2026-08-31",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 450.1664123535156,
-        "change_pct": -1.9370993003794634,
+        "close": 450.1663818359375,
+        "change_pct": -1.9371059482371167,
         "date": "2026-08-31",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -9638,7 +9695,7 @@
       },
       "wdc": {
         "close": 450.0564880371094,
-        "change_pct": -0.02441859574363603,
+        "change_pct": -0.024411818221503623,
         "date": "2026-09-01",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -9694,8 +9751,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "wdc": {
-        "close": 448.5177917480469,
-        "change_pct": -0.34188959163180543,
+        "close": 448.517822265625,
+        "change_pct": -0.34188281079896576,
         "date": "2026-09-02",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -9752,7 +9809,7 @@
       },
       "wdc": {
         "close": 441.1940612792969,
-        "change_pct": -1.6328740138059183,
+        "change_pct": -1.6328807067984896,
         "date": "2026-09-03",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -9916,8 +9973,8 @@
         "source": "Yahoo Finance chart / Stooq fallback"
       },
       "nvda": {
-        "close": 225.11790466308594,
-        "change_pct": -2.0098917802182314,
+        "close": 225.11788940429688,
+        "change_pct": -2.009898422117262,
         "date": "2026-09-08",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -9974,7 +10031,7 @@
       },
       "nvda": {
         "close": 223.0634765625,
-        "change_pct": -0.9126009340130525,
+        "change_pct": -0.91259421773775,
         "date": "2026-09-09",
         "source": "Yahoo Finance chart / Stooq fallback"
       },
@@ -14041,63 +14098,6 @@
         "value": 161.8090057373047,
         "change_pct": 0.12376304230481416,
         "date": "2026-12-24",
-        "source": "FRED DEXJPUS / Federal Reserve H.10"
-      }
-    },
-    {
-      "date": "2026-12-29",
-      "kioxia": {
-        "open": 8680.0,
-        "high": 8826.0,
-        "low": 8547.0,
-        "close": 8676.0,
-        "change_pct": 1.355140186915893,
-        "volume": 68702900
-      },
-      "verified": true,
-      "price_basis": "yahoo_adjclose_split_consistent",
-      "volume_basis": "reported_daily_volume",
-      "us_session_date": "2026-12-24",
-      "sox": {
-        "close": 9743.25,
-        "change_pct": -0.895205700998658,
-        "date": "2026-12-24",
-        "source": "FRED NASDAQSOX / Nasdaq"
-      },
-      "sndk": {
-        "close": 87.69999694824219,
-        "change_pct": 0.27440871973680725,
-        "date": "2026-12-28",
-        "source": "Yahoo Finance chart / Stooq fallback"
-      },
-      "mu": {
-        "close": 746.260009765625,
-        "change_pct": -1.8130662318622703,
-        "date": "2026-12-28",
-        "source": "Yahoo Finance chart / Stooq fallback"
-      },
-      "nvda": {
-        "close": 141.85000610351562,
-        "change_pct": 0.014104401186409987,
-        "date": "2026-12-28",
-        "source": "Yahoo Finance chart / Stooq fallback"
-      },
-      "wdc": {
-        "close": 358.4700012207031,
-        "change_pct": -0.3613385865043228,
-        "date": "2026-12-28",
-        "source": "Yahoo Finance chart / Stooq fallback"
-      },
-      "us10y": {
-        "value": 5.0360002517700195,
-        "change_pct": -0.07936008392818161,
-        "date": "2026-12-28",
-        "source": "FRED DGS10 / Federal Reserve H.15"
-      },
-      "usdjpy": {
-        "value": 161.90699768066406,
-        "change_pct": 0.06056025306679924,
-        "date": "2026-12-28",
         "source": "FRED DEXJPUS / Federal Reserve H.10"
       }
     }
